@@ -1,0 +1,202 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:47:44+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:47:44+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001440 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001440 --output ./derivatives bash './code/run.sh' '.' '001440' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001440/draft/dandiset.yaml?versionId=nRmDauH3E8nzMW4kMK3g1cDq3OCK9qp2'"...
+2026-12-13T04:47:44+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001440 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/README (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/CHANGES (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axon-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/participants.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axonmyelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-myelin-manual.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/samples.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/participants.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/samples.tsv (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.png (file) [registered URL]
+fromkey(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/001440/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.json (file) [registered URL]
+action summary:
+  fromkey (ok: 48)
+Registered 48 of 48 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001440 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:47:52,233 [    INFO] Validating 48 files
+2026-12-13 04:47:52,531 [ WARNING] No BIDS reference root provided.
+2026-12-13 04:47:52,531 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:47:52,584 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-13 04:47:52,585 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-13 04:47:53,775 [    INFO] [1/48] participants.tsv: 1 issue
+2026-12-13 04:47:53,850 [    INFO] [2/48] samples.tsv: OK
+2026-12-13 04:47:53,925 [    INFO] [3/48] participants.json: 1 issue
+2026-12-13 04:47:54,001 [    INFO] [4/48] samples.json: 1 issue
+2026-12-13 04:47:54,078 [    INFO] [5/48] dataset_description.json: 153 issues
+2026-12-13 04:47:54,152 [    INFO] [6/48] README: OK
+2026-12-13 04:47:54,226 [    INFO] [7/48] CHANGES: OK
+2026-12-13 04:47:54,303 [    INFO] [8/48] sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:54,377 [    INFO] [9/48] sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:54,454 [    INFO] [10/48] sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:54,532 [    INFO] [11/48] sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:54,609 [    INFO] [12/48] sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:54,681 [    INFO] [13/48] sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:54,758 [    INFO] [14/48] sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:54,835 [    INFO] [15/48] sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:54,911 [    INFO] [16/48] derivatives/labels/dataset_description.json: OK
+2026-12-13 04:47:54,988 [    INFO] [17/48] sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:55,063 [    INFO] [18/48] sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:55,140 [    INFO] [19/48] sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:55,214 [    INFO] [20/48] sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:55,291 [    INFO] [21/48] sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:55,367 [    INFO] [22/48] sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:55,443 [    INFO] [23/48] sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.png: 16 issues
+2026-12-13 04:47:55,517 [    INFO] [24/48] sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.json: 1 issue
+2026-12-13 04:47:55,598 [    INFO] [25/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:55,671 [    INFO] [26/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:55,748 [    INFO] [27/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:55,823 [    INFO] [28/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:55,899 [    INFO] [29/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:55,974 [    INFO] [30/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:56,050 [    INFO] [31/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:56,124 [    INFO] [32/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:56,201 [    INFO] [33/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:56,281 [    INFO] [34/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:56,357 [    INFO] [35/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:56,431 [    INFO] [36/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:56,510 [    INFO] [37/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:56,582 [    INFO] [38/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:56,658 [    INFO] [39/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:56,735 [    INFO] [40/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:56,807 [    INFO] [41/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:56,878 [    INFO] [42/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:56,958 [    INFO] [43/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:57,036 [    INFO] [44/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:57,106 [    INFO] [45/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:57,186 [    INFO] [46/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-13 04:47:57,259 [    INFO] [47/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-13 04:47:57,333 [    INFO] [48/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-13 04:47:57,339 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 201
+By severity:
+  ERROR: 32
+  HINT: 121
+  INFO: 48
+By validator:
+  bids-validator-deno: 152
+  dandi: 49
+By standard:
+  BIDS: 152
+  DANDI-LAYOUT: 49
+2026-12-13 04:47:57,339 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.47.49Z-4133.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 04:47:58,108 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.47.58Z-6402.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001440/001440/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001440/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:48:00+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 001440 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001440 --output ./derivatives bash './code/run.sh' '.' '001440' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001440/draft/dandiset.yaml?versionId=nRmDauH3E8nzMW4kMK3g1cDq3OCK9qp2'
+Log files location: ./logs/duct_
+Wall Clock Time: 16.000 sec
+Memory Peak Usage (RSS): 624.0 MB
+Memory Average Usage (RSS): 273.7 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 141.2 GB
+Memory Peak Percentage: 3.50%
+Memory Average Percentage: 1.39%
+CPU Peak Usage: 424.50%
+Average CPU Usage: 123.54%
+
