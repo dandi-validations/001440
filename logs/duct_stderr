@@ -1,0 +1,77 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:46:12,173 [    INFO] Validating 48 files
+2026-12-26 13:46:12,387 [ WARNING] No BIDS reference root provided.
+2026-12-26 13:46:12,388 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-26 13:46:12,428 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-26 13:46:12,428 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-26 13:46:13,227 [    INFO] [1/48] participants.tsv: 1 issue
+2026-12-26 13:46:13,277 [    INFO] [2/48] README: OK
+2026-12-26 13:46:13,329 [    INFO] [3/48] samples.tsv: OK
+2026-12-26 13:46:13,379 [    INFO] [4/48] participants.json: 1 issue
+2026-12-26 13:46:13,429 [    INFO] [5/48] dataset_description.json: 153 issues
+2026-12-26 13:46:13,479 [    INFO] [6/48] samples.json: 1 issue
+2026-12-26 13:46:13,529 [    INFO] [7/48] CHANGES: OK
+2026-12-26 13:46:13,579 [    INFO] [8/48] sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:13,628 [    INFO] [9/48] sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:13,680 [    INFO] [10/48] sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:13,727 [    INFO] [11/48] sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:13,777 [    INFO] [12/48] derivatives/labels/dataset_description.json: OK
+2026-12-26 13:46:13,826 [    INFO] [13/48] sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:13,876 [    INFO] [14/48] sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:13,926 [    INFO] [15/48] sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:13,978 [    INFO] [16/48] sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:14,030 [    INFO] [17/48] sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:14,079 [    INFO] [18/48] sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:14,129 [    INFO] [19/48] sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:14,178 [    INFO] [20/48] sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:14,228 [    INFO] [21/48] sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:14,276 [    INFO] [22/48] sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:14,326 [    INFO] [23/48] sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.png: 16 issues
+2026-12-26 13:46:14,375 [    INFO] [24/48] sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF.json: 1 issue
+2026-12-26 13:46:14,429 [    INFO] [25/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:14,478 [    INFO] [26/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:14,527 [    INFO] [27/48] derivatives/labels/sub-uoftRat09/micr/sub-uoftRat09_sample-uoftRat09_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:14,576 [    INFO] [28/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:14,627 [    INFO] [29/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:14,679 [    INFO] [30/48] derivatives/labels/sub-uoftRat02/micr/sub-uoftRat02_sample-uoftRat02_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:14,729 [    INFO] [31/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:14,780 [    INFO] [32/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:14,829 [    INFO] [33/48] derivatives/labels/sub-uoftRat07/micr/sub-uoftRat07_sample-uoftRat07_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:14,877 [    INFO] [34/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:14,926 [    INFO] [35/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:14,976 [    INFO] [36/48] derivatives/labels/sub-uoftRat17/micr/sub-uoftRat17_sample-uoftRat17_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:15,026 [    INFO] [37/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:15,075 [    INFO] [38/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:15,123 [    INFO] [39/48] derivatives/labels/sub-uoftRat04/micr/sub-uoftRat04_sample-uoftRat04_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:15,175 [    INFO] [40/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:15,223 [    INFO] [41/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:15,275 [    INFO] [42/48] derivatives/labels/sub-uoftRat10/micr/sub-uoftRat10_sample-uoftRat10_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:15,326 [    INFO] [43/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:15,379 [    INFO] [44/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:15,429 [    INFO] [45/48] derivatives/labels/sub-uoftRat08/micr/sub-uoftRat08_sample-uoftRat08_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:15,482 [    INFO] [46/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-myelin-manual.png: OK
+2026-12-26 13:46:15,532 [    INFO] [47/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axon-manual.png: OK
+2026-12-26 13:46:15,580 [    INFO] [48/48] derivatives/labels/sub-uoftRat16/micr/sub-uoftRat16_sample-uoftRat16_acq-roi_BF_seg-axonmyelin-manual.png: OK
+2026-12-26 13:46:15,585 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 201
+By severity:
+  ERROR: 32
+  HINT: 121
+  INFO: 48
+By validator:
+  bids-validator-deno: 152
+  dandi: 49
+By standard:
+  BIDS: 152
+  DANDI-LAYOUT: 49
+2026-12-26 13:46:15,585 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.46.10Z-3770.log
+2026-12-26 13:46:16,182 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.46.16Z-6033.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
