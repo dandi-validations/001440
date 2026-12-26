@@ -1,0 +1,124 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.9/context.json
+about: []
+access:
+- schemaKey: AccessRequirements
+  status: dandi:OpenAccess
+assetsSummary:
+  approach: []
+  dataStandard:
+  - identifier: RRID:SCR_016124
+    name: Brain Imaging Data Structure (BIDS)
+    schemaKey: StandardsType
+  measurementTechnique: []
+  numberOfBytes: 8310845
+  numberOfFiles: 31
+  numberOfSamples: 8
+  numberOfSubjects: 8
+  schemaKey: AssetsSummary
+  species: []
+  variableMeasured: []
+citation: Däschler, Simeon; Bourget, Marie-Hélène; Collin, Armand; Derakhshan, Dorsa;
+  Sharma, Vasudev; Asenov, Stoyan; Gordon, Tessa; Cohen-Adad, Julien; Borschel, Gregory
+  Howard (2025) Bright-Field Images of Rat Nerves at Different Regeneration Stages
+  with Axon and Myelin Segmentations (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/001440/draft
+contributor:
+- identifier: 0000-0001-8130-7714
+  includeInCitation: true
+  name: Däschler, Simeon
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  - dcite:Researcher
+  - dcite:Conceptualization
+  - dcite:ProjectMember
+  schemaKey: Person
+- includeInCitation: true
+  name: Bourget, Marie-Hélène
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  - dcite:DataCurator
+  - dcite:Researcher
+  - dcite:ProjectMember
+  schemaKey: Person
+- affiliation: []
+  email: armand.collin@polymtl.ca
+  identifier: 0009-0005-3258-122X
+  includeInCitation: true
+  name: Collin, Armand
+  roleName:
+  - dcite:ContactPerson
+  schemaKey: Person
+- includeInCitation: true
+  name: Derakhshan, Dorsa
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- includeInCitation: true
+  name: Sharma, Vasudev
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- includeInCitation: true
+  name: Asenov, Stoyan
+  roleName:
+  - dcite:DataCurator
+  schemaKey: Person
+- includeInCitation: true
+  name: Gordon, Tessa
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- email: jcohen@polymtl.ca
+  identifier: 0000-0003-3662-9532
+  includeInCitation: true
+  name: Cohen-Adad, Julien
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:DataCurator
+  - dcite:DataManager
+  - dcite:Maintainer
+  - dcite:Supervision
+  schemaKey: Person
+- identifier: 0000-0001-7691-5264
+  includeInCitation: true
+  name: Borschel, Gregory Howard
+  roleName:
+  - dcite:Author
+  - dcite:Conceptualization
+  - dcite:DataCollector
+  - dcite:FundingAcquisition
+  - dcite:Supervision
+  schemaKey: Person
+dateCreated: '2025-05-08T13:49:30.165960+00:00'
+description: "- Bright-Field Optical Microscopy (BF) dataset for AxonDeepSeg (https://axondeepseg.readthedocs.io/)\n\n-
+  Rat peripheral nerves across different axonal regeneration stages.\n\n- Data collected
+  from adult rats in experimental nerve repair studies.\n\n- 8 samples cropped to
+  ROI used as training data.\n    - sub-uoftRat02\n    - sub-uoftRat04\n    - sub-uoftRat07\n
+  \   - sub-uoftRat08\n    - sub-uoftRat09\n    - sub-uoftRat10\n    - sub-uoftRat16\n
+  \   - sub-uoftRat17\n\n- Corresponding axon, myelin, axonmyelin manual segmentation
+  \"labels\" in derivatives.\n\n- This dataset is a subset of the full dataset used
+  in this publication:\n\n    - https://www.nature.com/articles/s41598-022-10066-6\n\n
+  \   - training set for the AxonDeepSeg model developed and validated in the article\n"
+ethicsApproval: []
+id: DANDI:001440/draft
+identifier: DANDI:001440
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/001440/versions/draft/assets/
+name: Bright-Field Images of Rat Nerves at Different Regeneration Stages with Axon
+  and Myelin Segmentations
+relatedResource: []
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.9
+studyTarget:
+- rat peripheral nerves
+- experimental nerve regeneration study
+- axon segmentation
+- myelin segmentation
+url: https://dandiarchive.org/dandiset/001440/draft
+version: draft
+wasGeneratedBy: []
